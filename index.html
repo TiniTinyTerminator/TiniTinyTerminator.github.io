@@ -1,18 +1,69 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Max Bensink</title><meta name="claude:search" content="Online CV and project portfolio of Max Bensink, electrical engineer and MSc student at TU Delft. It opens on a blue band with a portrait made of detector pixels that can be tapped, followed by a timeline of work, projects including a step-by-step interactive model of an FPGA cluster counting algorithm, education, skills and contact links. It prints as an A4 CV."><meta name="description" content="Max Bensink, electrical engineer and MSc student at TU Delft. FPGA, analogue and RF hardware experience from CERN, UMC Utrecht and Nikhef."><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="preload" href="/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/_astro/index.CelfKYLH.css"></head><body><a class="skip" href="#profile">Skip to content</a><nav class="bar" aria-label="Main"><a class="name" href="#top">Max Bensink</a><div><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav><header id="top"><div class="intro"><img class="paper" src="/img/max.jpg" width="250" height="250" alt=""><div class="id"><h1>Max Bensink</h1><p class="role">Electrical engineer, MSc student at TU Delft</p></div><p class="pitch">FPGA, analogue and RF hardware experience from CERN, UMC Utrecht and Nikhef. Now specialising in low-level chip design.</p><p class="act"><a class="btn" href="#projects">See my projects</a> <button class="btn ghost" id="print" type="button">Save CV as PDF</button></p><address class="paper">maxbensink@outlook.com<br>linkedin.com/in/maxbensink<br>github.com/TiniTinyTerminator</address></div><figure><canvas id="face" role="img" aria-label="Portrait of Max, drawn as a grid of light squares on blue"></canvas><figcaption>Drawn like a pixel detector, the kind of chip I worked with at CERN. <button id="fire" type="button">Fire a particle</button></figcaption></figure><script type="module" src="/_astro/Portrait.astro_astro_type_script_index_0_lang.D78cBxHG.js"></script></header><main><section id="profile"><img src="/img/max.jpg" width="250" height="250" alt="Max Bensink"><div><h2>About me</h2><p class="lead">I enjoy challenges that broaden my skills, and I’m a sporty person who likes working with others. Away from the lab you’ll find me snowboarding, wakeboarding or surfing, or busy with film, photography and games.</p></div></section><section id="experience"><h2>Engineering experience</h2><div class="entry"><h3>Engineering Consultant</h3><p class="when where">May 2025 to now</p><p class="org">Bensink Engineering</p><p class="when where">Part-time, remote</p><ul>
+<li>Independent engineering work alongside my studies.</li>
+</ul>
+</div><div class="entry"><h3>Technical Student</h3><p class="when where">Mar 2024 to Apr 2025</p><p class="org"><a href="https://home.cern">CERN</a></p><p class="when where">Meyrin, Switzerland</p><ul>
+<li>Verified FPGA-based algorithms using testbenches and Monte Carlo simulations.</li>
+<li>Tested FPGA-based readout algorithms and readout chips under real operating conditions.</li>
+<li>Profiled resource usage and latency to optimise algorithms for high-throughput data processing.</li>
+</ul>
+</div><div class="entry"><h3>Graduation Intern</h3><p class="when where">Sep 2023 to Jan 2024</p><p class="org"><a href="https://www.movares.nl">Movares</a></p><p class="when where">Utrecht, Netherlands</p><ul>
+<li>Analysed the existing vibration measurement system and identified its main issues.</li>
+<li>Designed high-order analogue and digital filters.</li>
+<li>Tested and validated the redesigned data acquisition system.</li>
+</ul>
+</div><div class="entry"><h3>Summer Student</h3><p class="when where">Jun 2023 to Sep 2023</p><p class="org"><a href="https://home.cern">CERN</a></p><p class="when where">Meyrin, Switzerland</p><ul>
+<li>Verified an FPGA clustering algorithm by analysing its firmware and simulations.</li>
+<li>Wrote a C++ simulation of the algorithm.</li>
+</ul>
+</div><div class="entry"><h3>Hardware Engineer</h3><p class="when where">Dec 2022 to Jun 2023</p><p class="org"><a href="https://www.umcutrecht.nl">University Medical Centre Utrecht</a></p><p class="when where">Utrecht, Netherlands</p><ul>
+<li>Designed HDL to control MRI gradient amplifiers.</li>
+<li>Built testbenches to verify the HDL components.</li>
+</ul>
+</div><div class="entry"><h3>Instrument Designer (intern, then engineer)</h3><p class="when where">Oct 2021 to May 2022</p><p class="org"><a href="https://www.umcutrecht.nl">University Medical Centre Utrecht</a></p><p class="when where">Utrecht, Netherlands</p><ul>
+<li>Designed high-power PCBs for Ultra High Frequency (UHF) operation.</li>
+<li>Evaluated antenna designs under heavy loading from metal and human tissue.</li>
+</ul>
+</div><div class="entry"><h3>Hardware Engineer Intern</h3><p class="when where">Feb 2020 to Aug 2020</p><p class="org"><a href="https://www.nikhef.nl">Nikhef</a></p><p class="when where">Amsterdam, Netherlands</p><ul>
+<li>Programmed a Linux-based C++ application with network and hardware control.</li>
+<li>Designed and programmed high-speed gateware.</li>
+<li>Implemented direct control from the Linux kernel to the gateware over the AXI protocol.</li>
+</ul>
+</div></section><section id="leadership"><h2>Other experience</h2><div class="entry"><h3>Team Leader</h3><p class="when where">Jul 2025 to now</p><p class="org"><a href="https://thelocalheroes.nl">Local Heroes</a></p><p class="when where">The Hague, Netherlands</p><ul>
+<li>Lead large bar teams at festivals and events, keeping service smooth under pressure.</li>
+</ul>
+</div></section><section id="projects"><h2>Projects</h2><article id="cluster-counting"><h3>Real-time cluster counting for CMS</h3><p class="when">CERN, 2023 to 2025. FPGA, C++, ROOT, Python</p><p>The CMS tracker will measure luminosity by counting clusters: groups of neighbouring pixels hit by a particle. An FPGA does this in real time on the data from the RD53 readout chip. The algorithm existed but had never run on real hardware. I reworked its stream decoder to follow the RD53 specification and designed a sorter that puts the data in the order the algorithm expects. In a test beam at the PS-T9 beamline I checked its counts event by event against software, and fixed the faults this revealed.</p>
+<p>Before that, as a summer student, I tested the algorithm in simulation with ROOT. Its cluster count stayed linear from a pileup of 0.5 up to 200 collisions per bunch crossing, and it found slightly more clusters than the existing High-Level Trigger algorithm.</p>
+<div class="demo"><div class="board"><svg id="hits" viewBox="0 0 240 120" role="img" aria-label="Pixel hit map of 6 by 3 quartercores"></svg><div class="tools"><button type="button" id="more">New hits</button> <button type="button" id="clear">Clear</button> <span class="hint">Tap pixels to add or remove hits.</span></div></div><div class="steps"><ol id="stepnav" aria-label="Steps of the algorithm"></ol><div id="stepbody" aria-live="polite"></div><div class="stepbtns"><button type="button" id="prev">Previous step</button> <button type="button" id="next">Next step</button></div><table id="tally"><caption>Clusters counted</caption><tbody></tbody></table></div></div><p class="note">An interactive model of the algorithm’s steps as described in my presentation, run on hits you draw. Pixels count as touching at sides and corners here.</p><script type="module" src="/_astro/ClusterDemo.astro_astro_type_script_index_0_lang.lPtT7UyF.js"></script><p class="more"><a href="https://indico.cern.ch/event/1452539/contributions/6162731/attachments/2950846/5187080/Real-time%20Cluster%20Counting%20Using%20the%20RB53%20Readout%20Chip.pdf">Slides of my presentation at CERN</a><a href="https://github.com/TiniTinyTerminator/rd53event">RD53 decoder source code</a></p></article><article id="mri-gradient"><h3>MRI gradient amplifier control</h3><p class="when">UMC Utrecht. VHDL</p><p>Control logic for MRI gradient amplifiers that regulates their output from real-time RMS measurements, verified with dedicated testbenches. I am a co-author of the ISMRM 2025 abstract “Silent 3D MRSI at Ultrasonic gradient speeds using a dual-axis head insert gradient at 7T”.</p>
+<p class="more"><a href="https://doi.org/10.58530/2025/2582">Read the abstract</a></p></article><article id="siox"><h3>Siox</h3><p class="when">In development. Rust, LLVM</p><p>A hardware description language with Rust-like syntax that aims to make FPGA development simpler and safer. The compiler and simulator work end to end. Synthesis is not supported yet.</p>
+<pre><code>entity Counter {
+    clk: Bit in,
+    rst: Logic in,
+    count: unsigned&lt;8&gt; out,
+}
 
-<head>
-    <meta charset="UTF-8" />
-    <link rel="icon" href="/favicon.ico" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My portofolio</title>
-  <script type="module" crossorigin src="/assets/index.a4520d89.js"></script>
-  <link rel="stylesheet" href="/assets/index.50b0498d.css">
-</head>
+impl Counter {
+    let value: unsigned&lt;8&gt; = 0;
 
-<body>
-    <div id="app"></div>
-    
-</body>
+    update: process {
+        if clk.rising() {
+            if rst == '1' { value = 0; }
+            else { value = value + 1; }
+        }
+    }
 
-</html>
+    count = value;
+}
+</code></pre>
+<p class="more"><a href="https://github.com/Siox-lang/sioxc">Siox compiler source code</a></p></article><article id="gpu-edges" class="web"><h3>GPU edge detection and clustering</h3><p class="when">2024. CUDA, C++, OpenCV</p><p>A Canny edge filter written as CUDA kernels. A second stage groups connected edges and removes the small ones. It processes single images or a live camera feed.</p>
+<ol class="strip"><li><img src="/img/cuda-bw.png" width="200" height="200" alt="Greyscale aerial photo of a harbour">Input</li><li><img src="/img/cuda-canny.png" width="200" height="200" alt="White edge lines on black">Edges</li><li><img src="/img/cuda-filtered.png" width="200" height="200" alt="Edge lines coloured by group">Grouped</li></ol><p class="more"><a href="https://github.com/TiniTinyTerminator/cuda_clusters">Edge detector source code</a></p></article></section><section id="education"><h2>Education</h2><div class="entry"><h3>MSc Electrical Engineering</h3><p class="when where">Aug 2026 to now</p><p class="org"><a href="https://www.tudelft.nl">Delft University of Technology</a></p><p class="when where">Delft, Netherlands</p><ul>
+<li>Microelectronics track, specialising in devices with a focus on low-level chip design.</li>
+<li>Covers the design, fabrication and testing of semiconductor devices and integrated circuits.</li>
+</ul>
+</div><div class="entry"><h3>Bridging programme for MSc Electrical Engineering</h3><p class="when where">Sep 2025 to Jun 2026</p><p class="org"><a href="https://www.tudelft.nl">Delft University of Technology</a></p><p class="when where">Delft, Netherlands</p><ul>
+<li>Completed the mathematics courses required for admission to the MSc.</li>
+</ul>
+</div><div class="entry"><h3>BSc Electrical Engineering</h3><p class="when where">Sep 2018 to Feb 2024</p><p class="org"><a href="https://www.hu.nl">HU University of Applied Sciences Utrecht</a></p><p class="when where">Utrecht, Netherlands</p><ul>
+<li>Specialised in embedded systems, analogue design and RF electronics.</li>
+<li>Minor in Next Level Engineering (2021 to 2022): an interdisciplinary project applying systems engineering methods.</li>
+</ul>
+</div></section><section id="skills"><h2>Skills</h2><dl><div><dt>Hardware</dt><dd>FPGA (Xilinx Vivado), RF PCBs, low-noise design, DSP, embedded systems, circuit simulation</dd></div><div><dt>Software</dt><dd>C/C++, Python, ROOT, Linux, Git, OpenCV, CUDA, machine learning</dd></div><div><dt>Communication</dt><dd>Customer contact, presenting, technical writing</dd></div><div><dt>Project management</dt><dd>Team leadership, Agile, planning and coordination, working under pressure</dd></div><div><dt>Languages</dt><dd>Dutch (native), English (C1 to C2)</dd></div></dl></section><section id="certificates"><h2>Certificates</h2><dl><div><dt>GPU Programming</dt><dd>Coursera, June 2024. CUDA, parallel computing, performance optimisation</dd></div><div><dt>Machine Learning Specialization</dt><dd>Coursera, December 2022. Neural networks, regression, decision trees, clustering</dd></div><div><dt>Google Data Analytics Specialization</dt><dd>Coursera, November 2022. SQL, R, Tableau, data analysis</dd></div></dl></section></main><footer id="contact"><h2>Get in touch</h2><p>Have a question about my work, or an opportunity in FPGA or hardware design? I’d like to hear from you.</p><p class="links"><a href="mailto:maxbensink@outlook.com">maxbensink@outlook.com</a> <a href="https://www.linkedin.com/in/maxbensink">LinkedIn</a> <a href="https://github.com/TiniTinyTerminator">GitHub</a></p></footer><script type="module">var e=e=>document.getElementById(e);matchMedia(`(prefers-reduced-motion: reduce)`),e(`print`).addEventListener(`click`,()=>window.print());var t=new Map([...document.querySelectorAll(`.bar div a`)].map(e=>[e.hash.slice(1),e])),n=new IntersectionObserver(e=>e.forEach(e=>{let n=t.get(e.target.id);e.isIntersecting?n.setAttribute(`aria-current`,`true`):n.removeAttribute(`aria-current`)}),{rootMargin:`-40% 0px -55% 0px`});t.forEach((t,r)=>n.observe(e(r)));</script></body></html>
